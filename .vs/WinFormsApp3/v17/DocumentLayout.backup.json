@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cabz3\\source\\repos\\WinFormsApp3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE0ABBD-D5F3-4C4A-B935-C1051EAEB598}|WinFormsApp3\\WinFormsApp3.csproj|C:\\Users\\cabz3\\source\\repos\\WinFormsApp3\\winformsapp3\\gamescreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3FE0ABBD-D5F3-4C4A-B935-C1051EAEB598}|WinFormsApp3\\WinFormsApp3.csproj|solutionrelative:winformsapp3\\gamescreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE0ABBD-D5F3-4C4A-B935-C1051EAEB598}|WinFormsApp3\\WinFormsApp3.csproj|c:\\users\\cabz3\\source\\repos\\winformsapp3\\winformsapp3\\gamescreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE0ABBD-D5F3-4C4A-B935-C1051EAEB598}|WinFormsApp3\\WinFormsApp3.csproj|solutionrelative:winformsapp3\\gamescreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE0ABBD-D5F3-4C4A-B935-C1051EAEB598}|WinFormsApp3\\WinFormsApp3.csproj|C:\\Users\\cabz3\\source\\repos\\WinFormsApp3\\winformsapp3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3FE0ABBD-D5F3-4C4A-B935-C1051EAEB598}|WinFormsApp3\\WinFormsApp3.csproj|solutionrelative:winformsapp3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE0ABBD-D5F3-4C4A-B935-C1051EAEB598}|WinFormsApp3\\WinFormsApp3.csproj|c:\\users\\cabz3\\source\\repos\\winformsapp3\\winformsapp3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE0ABBD-D5F3-4C4A-B935-C1051EAEB598}|WinFormsApp3\\WinFormsApp3.csproj|solutionrelative:winformsapp3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameScreen.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\cabz3\\source\\repos\\WinFormsApp3\\WinFormsApp3\\GameScreen.cs",
+              "RelativeDocumentMoniker": "WinFormsApp3\\GameScreen.cs",
+              "ToolTip": "C:\\Users\\cabz3\\source\\repos\\WinFormsApp3\\WinFormsApp3\\GameScreen.cs [Design]",
+              "RelativeToolTip": "WinFormsApp3\\GameScreen.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-22T14:30:40.655Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameScreen.cs",
+              "DocumentMoniker": "C:\\Users\\cabz3\\source\\repos\\WinFormsApp3\\WinFormsApp3\\GameScreen.cs",
+              "RelativeDocumentMoniker": "WinFormsApp3\\GameScreen.cs",
+              "ToolTip": "C:\\Users\\cabz3\\source\\repos\\WinFormsApp3\\WinFormsApp3\\GameScreen.cs",
+              "RelativeToolTip": "WinFormsApp3\\GameScreen.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwF4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-25T09:13:54.674Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\cabz3\\source\\repos\\WinFormsApp3\\WinFormsApp3\\Form1.cs",
+              "RelativeDocumentMoniker": "WinFormsApp3\\Form1.cs",
+              "ToolTip": "C:\\Users\\cabz3\\source\\repos\\WinFormsApp3\\WinFormsApp3\\Form1.cs",
+              "RelativeToolTip": "WinFormsApp3\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T14:44:15.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\cabz3\\source\\repos\\WinFormsApp3\\WinFormsApp3\\Form1.cs",
+              "RelativeDocumentMoniker": "WinFormsApp3\\Form1.cs",
+              "ToolTip": "C:\\Users\\cabz3\\source\\repos\\WinFormsApp3\\WinFormsApp3\\Form1.cs [Design]",
+              "RelativeToolTip": "WinFormsApp3\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-22T14:30:35.139Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
